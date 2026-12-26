@@ -1,4 +1,5 @@
-<img width="1496" height="640" alt="image" src="https://github.com/user-attachments/assets/c8f51461-d4b0-4605-bdee-94df008427d5" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/e9e7ee25-249a-4fc9-93c6-7dc81601c310" />
+
 
 Reading Journey Tracker 📚
 
