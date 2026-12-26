@@ -1,0 +1,16 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+sqlalchemy==2.0.48
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+pg8000==1.31.8
+psycopg[binary]==3.3.10
+pwdlib==0.4.2
+argon2-cffi==25.1.0
+PyJWT==2.15.1
+python-dotenv==1.2.4
+python-multipart==0.0.34
+cloudinary==1.47.0
+google-auth==2.63.4
+requests==2.34.2

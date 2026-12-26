@@ -1,0 +1,61 @@
+/* READIFY Signup Page Styles */
+.signup-card {
+  max-width: 448px;
+}
+
+.signup-card__brand {
+  margin-bottom: 18px;
+}
+
+.signup-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.signup-brand-lockup:focus-visible {
+  outline: 2px solid var(--login-accent);
+  outline-offset: 3px;
+}
+
+.signup-brand-lockup__logo {
+  width: 30px;
+  height: 30px;
+}
+
+.signup-brand-lockup__name {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--login-primary);
+}
+
+.signup-card__header {
+  margin-bottom: 22px;
+}
+
+.signup-form {
+  gap: 16px;
+}
+
+.signup-submit-btn {
+  margin-top: 6px;
+}
+
+.signup-card__footer {
+  margin-top: 22px;
+}
+
+@media (max-width: 899px) {
+  .signup-page .login-branding {
+    display: none;
+  }
+
+  .signup-page .login-form-panel {
+    min-height: 100svh;
+    align-items: center;
+    padding: 28px 16px 36px;
+  }
+}
